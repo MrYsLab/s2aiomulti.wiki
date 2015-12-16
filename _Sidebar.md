@@ -4,3 +4,4 @@
   * [Install the Arduino IDE on your PC](https://github.com/MrYsLab/s2aio/wiki/Installing-the-Arduino-IDE)
   * [Upload FirmataPlus to all Arduino boards](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino)
   * [Install the Scratch off-line editor](https://github.com/MrYsLab/s2aio/wiki/Installing-the-Scratch-Offline-Editor)
+  * [Installing s2aiomulti]()
