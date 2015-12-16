@@ -6,4 +6,6 @@ s2aior
 
 This will start the router. The router will read the configuration file and start an Arduino server for each board specified.
 
-If you 
+You may start Scratch and load the extension blocks either before or after starting the router.
+
+Once all servers are instantiated, the Scratch connectivity indicator should turn green.
