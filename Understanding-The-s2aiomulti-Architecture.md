@@ -13,3 +13,4 @@ The diagram below shows the typical s2aiomulti dataflow.
 ![](https://github.com/MrYsLab/s2aiomulti/blob/master/documentation/dataFlow.png)
 
 **Scratch Command Block Processing**
+When Scratch executes a command block, such as writing to a digital pin, or moving a servo, it sends an HTTP extension message to the router. The message contains a board identifier, and the router uses this identifier to forward the message to 
