@@ -11,3 +11,5 @@ You may start Scratch and load the extension blocks either before or after start
 Once all servers are instantiated, the Scratch connectivity indicator should turn green.
 
 ![](https://github.com/MrYsLab/s2aiomulti/blob/master/documentation/connected)
+
+At this point, you may start writing your Scratch project!
