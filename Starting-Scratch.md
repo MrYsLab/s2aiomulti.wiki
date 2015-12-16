@@ -15,6 +15,7 @@ A path will be printed to the terminal window, and will look something like the 
 The Configuration File is located at: 
 /usr/local/lib/python3.5/dist-packages/s2aior/configuration/configuration.cfg 
 
+
 !!!!!
 ```
 
@@ -26,5 +27,6 @@ directory, you should see the following files:
 
 ![](https://github.com/MrYsLab/s2aiomulti/blob/master/documentation/sprojects.png)
 
+To load the blocks for your language, select File/Open
 
 
