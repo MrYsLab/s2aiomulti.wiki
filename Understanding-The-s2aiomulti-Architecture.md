@@ -8,7 +8,13 @@ It consists of 2 major software components:
 * The s2aios Arduino server
   * One per Arduino.
 
-All Arduino servers are connected to the router.
+The router and associated servers communicate via HTTP Scratch extension messages. The command messages from Scratch contain a "board identifier" field, and the router uses this field to forward the message to the appropriate router.
+
+Messages originated from the Arduino board (reporter messages) also contain a board identifier, so that the user can identify a reported value with the correct Arduino.
+
+
+
+
 
 Both of these components are based on [s2aio](https://github.com/MrYsLab/s2aio/wiki)
 
