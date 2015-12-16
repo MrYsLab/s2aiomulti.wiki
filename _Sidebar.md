@@ -1,3 +1,5 @@
 * [Home](https://github.com/MrYsLab/s2aiomulti/wiki)
 * Before Installing s2aiomulti
   * [Install Python 3.5](https://github.com/MrYsLab/s2aio/wiki/Installing-Python-3.5)
+  * [Install the Arduino IDE on your PC](https://github.com/MrYsLab/s2aio/wiki/Installing-the-Arduino-IDE)
+  * [Upload FirmataPlus to all Arduino boards](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino)
