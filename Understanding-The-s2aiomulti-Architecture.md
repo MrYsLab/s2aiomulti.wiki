@@ -8,6 +8,8 @@ It consists of 2 major software components:
 
 Both of these components are based on [s2aio](https://github.com/MrYsLab/s2aio/wiki)
 
-The diagram below shows the dataflow through the s2aiomulti software components.
+The diagram below shows the typical s2aiomulti dataflow.
 
 ![](https://github.com/MrYsLab/s2aiomulti/blob/master/documentation/dataFlow.png)
+
+**Scratch Command Block Processing**
