@@ -12,6 +12,8 @@ The router and associated servers communicate via HTTP Scratch extension message
 
 Messages originated from the Arduino board (reporter messages) also contain a board identifier, so that the user can identify a reported value with the correct Arduino.
 
+The Arduino servers contain an instance of pymata_aio. The server translates command and reporter messaging to and from the Firmata Protocol to provide a consistent interface to the Arduino boards.
+
 
 
 
