@@ -43,6 +43,11 @@ router_address = 127.0.0.1
 router_port = 50208
 ```
 
+Assuming you will be only using a USB cable for all of your Arduino boards, the only items you will need to modify are:
+
+1. active
+1. com_port
+
 * **Configuration Items**
   *   **board_id**
     *         DO NOT MODIFY THIS VALUE, IT IS PRESET FOR YOU.
@@ -66,3 +71,22 @@ If you are using a WiFi interface, set this field set to "None"
 
 
 You will need to edit a board section for each Arduino board you wish to add to the system. You should modify the board sections sequentially and not skip around. So if you have 3 boards, you should modify board sections 1, 2, and 3. 
+
+**Arduino With WiFi Connection**
+
+If you have an Arduino board that is using a WiFi connection, a typical entry make look something like:
+
+```
+[board3]
+board_id = 3
+active = no
+com_port = None
+http_server_address = 127.0.0.1
+http_server_port = 50216
+arduino_ip_address = 192.168.2.194
+arduino_ip_port = 2000
+router_address = 127.0.0.1
+router_port = 50208
+```
+
+The com_port is set to none, and the Arduino IP address and port are specified.
