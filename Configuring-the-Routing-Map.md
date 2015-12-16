@@ -45,14 +45,24 @@ router_port = 50208
 
 * **Configuration Items**
   *   **board_id**
+    *         DO NOT MODIFY THIS VALUE, IT IS PRESET FOR YOU.
   *   **active**
+    * Set this field to 'yes' for each board that you wish to add to the system.
   *   **com_port**
+    * If you are using a USB wired interface for you Arduino, set this field to the COM port that you normally use for this board. So for example, for Linux, this may contain: /dev/ttyACM0, or for Windows, it may be COM3.
+If you are using a WiFi interface, set this field set to "None"
   *   **http_server_address**
+    * DO NOT MODIFY THIS VALUE, IT IS PRESET FOR YOU.   Each s2aiomulti Arduino server contains its own aiohttp server and this is its IP address. The default is set to 127.0.0.1, the localhost address.
   *   **http_server_port**
+    * DO NOT MODIFY THIS VALUE, IT IS PRESET FOR YOU.   Each s2aiomulti Arduino server contains its own aiohttp server and this is the IP port for the server. The value must be unique for each Arduino board.
   *   **arduino_ip_address**
+    * DO NOT MODIFY THIS VALUE, IT IS PRESET FOR YOU. This field is used if your Arduino board can be controlled through an Ethernet connection.
   *   **arduino_ip_port**
+    * DO NOT MODIFY THIS VALUE, IT IS PRESET FOR YOU. This field is used if your Arduino board can be controlled through an Ethernet connection.
   *   **router_address**
+    * DO NOT MODIFY THIS VALUE, IT IS PRESET FOR YOU. This is the IP Address of the s2aiomulti router's HTTP server.
   *   **router_port**
+    * DO NOT MODIFY THIS VALUE, IT IS PRESET FOR YOU. This is the IP port of the s2aiomulti router's HTTP server.
 
 
 You will need to edit a board section for each Arduino board you wish to add to the system. You should modify the board sections sequentially and not skip around. So if you have 3 boards, you should modify board sections 1, 2, and 3. 
