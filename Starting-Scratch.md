@@ -34,3 +34,5 @@ To load the blocks for your language, select File/Open and the file for your lan
 Select "More Blocks" and you should the extension blocks appear in the pallete.
 
 ![](https://github.com/MrYsLab/s2aiomulti/blob/master/documentation/ex_blocks.png)
+
+NOTE: You may start Scratch and load the extension blocks either before or after the s2aior router is started.
