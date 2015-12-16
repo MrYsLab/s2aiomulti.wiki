@@ -90,3 +90,5 @@ router_port = 50208
 ```
 
 The com_port is set to none, and the Arduino IP address and port are specified.
+
+Note: Future versions of s2aiomulti may include a GUI edtior for the routing map.
