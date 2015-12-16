@@ -3,8 +3,10 @@
 ![](https://github.com/MrYsLab/s2aiomulti/blob/master/documentation/highlevel.png)
 
 It consists of 2 major software components:
-* The s2aior router - one router per s2aiomulti system
-* The s2aios Arduino server - on server for each Arduino board
+* The s2aior router
+  * One router connects to all of the s2aios Arduino Servers.
+* The s2aios Arduino server
+  * Each Arduino has an associated server. Each server connects to the router.
 
 Both of these components are based on [s2aio](https://github.com/MrYsLab/s2aio/wiki)
 
