@@ -10,5 +10,5 @@
 * [Starting s2aiomulti](https://github.com/MrYsLab/s2aiomulti/wiki/Starting-the-s2aior-Router)
 * Understanding s2aiomulti
   * [The Router](https://github.com/MrYsLab/s2aiomulti/wiki/s2aior)
-  * [The Arduino Server]()
+  * [The Arduino Server](https://github.com/MrYsLab/s2aiomulti/wiki/s2aios)
   * [Putting It All Together](https://github.com/MrYsLab/s2aiomulti/wiki/Putting-It-All-Together)
