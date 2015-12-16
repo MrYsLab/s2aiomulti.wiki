@@ -31,4 +31,6 @@ To load the blocks for your language, select File/Open and the file for your lan
 
 ![](https://github.com/MrYsLab/s2aiomulti/blob/master/documentation/sopen.png)
 
+Select "More Blocks" and you should the extension blocks appear in the pallete.
+
 
