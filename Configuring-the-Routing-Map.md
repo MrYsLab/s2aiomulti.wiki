@@ -1,4 +1,4 @@
-The s2aiomulti router, _s2aior_,will automatically create instances of the s2aiomulti Arduino server, _s2aios_,  for each Arduino board in your system. To configure the s2aios servers properly, a configuration file needs to be edited with the detailed parameters of your system.
+The s2aiomulti router, _s2aior_,will automatically create instances of the s2aiomulti Arduino server, _s2aios_,  for each Arduino board in your system. To configure the system properly, a configuration file needs to be edited with the detailed parameters of your system.
 
 **Where is the configuration file located?**
 
@@ -42,5 +42,17 @@ arduino_ip_port = None
 router_address = 127.0.0.1
 router_port = 50208
 ```
+
+* **Configuration Items**
+  *   **board_id**
+  *   **active**
+  *   **com_port**
+  *   **http_server_address**
+  *   **http_server_port**
+  *   **arduino_ip_address**
+  *   **arduino_ip_port**
+  *   **router_address**
+  *   **router_port**
+
 
 You will need to edit a board section for each Arduino board you wish to add to the system. You should modify the board sections sequentially and not skip around. So if you have 3 boards, you should modify board sections 1, 2, and 3. 
