@@ -9,5 +9,5 @@
 * [Starting Scratch](https://github.com/MrYsLab/s2aiomulti/wiki/Starting-Scratch)
 * [Starting s2aiomulti](https://github.com/MrYsLab/s2aiomulti/wiki/Starting-the-s2aior-Router)
 * [Understanding The s2aiomulti Architecture](https://github.com/MrYsLab/s2aiomulti/wiki/Understanding-The-s2aiomulti-Architecture)
-* [Looking Towards The Future]()
+* [Looking Towards The Future](https://github.com/MrYsLab/s2aiomulti/wiki/Looking-Towards-The-Future)
   
