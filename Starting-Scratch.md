@@ -1,1 +1,1 @@
-a
+Start the Scratch off-line editor. Add the s2aiomulti programming blocks
