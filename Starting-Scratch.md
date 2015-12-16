@@ -1,6 +1,26 @@
 Start the Scratch off-line editor. 
 
-Programming blocks are provided for all languages supported by s2aiomulti. The extension blocks are located in To load the blocks for you language, click on the File/Open menu in Scratch.
+Extension Programming Blocks are provided for all languages supported by s2aiomulti. To locate these files, 
+open a terminal window and type:
+
+`
+s2aior
+`
+A path will be printed to the terminal window, and will look something like the following:
+
+```
+!!!!!!
+The Configuration File is located at: 
+/usr/local/lib/python3.5/dist-packages/s2aior/configuration/configuration.cfg 
+
+!!!!!
+```
+
+The Scratch projects are located in a directory below the s2aior directory called scratch_files/projects.
+
+So using the example above, if you look in the 
+/usr/local/lib/python3.5/dist-packages/s2aior/scratch_files/projects 
+directory, you should see the following files:
 
 
 
