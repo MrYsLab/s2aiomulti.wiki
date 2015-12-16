@@ -10,3 +10,5 @@ Would you like to use input data from one Arduino board to control the outputs o
 Inspired by [Xi](https://github.com/MrYsLab/xi), and at the request of Seb Canet (you can see some of Seb's fantastic work [here](http://www.pedagogie.ac-nantes.fr/technologies-et-sciences-des-ingenieurs/documentation/didacticiels-tutoriels/piloter-arduino-par-scratch2-819284.kjsp?RH=1160222729156) and [here](http://www.technologiescollege.fr/blockly@rduino/) ), s2aiomulti uses the Scratch Off-Line editor as a single point controller for up to 10 Arduino boards.
 
 To install and use s2aiomulti, follow the steps outlined in the sidebar to the right.
+
+The current version is limited to Scratch. If there is enough interest, a Snap! version may be provided in the future.
