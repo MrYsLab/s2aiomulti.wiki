@@ -8,3 +8,4 @@
 * [Configuring the routing map](https://github.com/MrYsLab/s2aiomulti/wiki/Configuring-the-routing-map)
 * [Starting Scratch](https://github.com/MrYsLab/s2aiomulti/wiki/Starting-Scratch)
 * [Starting s2aiomulti](https://github.com/MrYsLab/s2aiomulti/wiki/Starting-the-s2aior-Router)
+* [Understanding How s2aiomulti Work]()
