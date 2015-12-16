@@ -12,6 +12,6 @@ Inspired by [Xi](https://github.com/MrYsLab/xi), and at the request of Seb Canet
 
 To install and use s2aiomulti, follow the steps outlined in the sidebar to the right.
 
-To understand the design details of s2aiomulti, go to 
+To understand the design details of s2aiomulti, please see [Understanding The s2aiomulti Architecture](https://github.com/MrYsLab/s2aiomulti/wiki/Understanding-The-s2aiomulti-Architecture)
 
 The current version is limited to Scratch. If there is enough interest, a Snap! version may be provided in the future.
