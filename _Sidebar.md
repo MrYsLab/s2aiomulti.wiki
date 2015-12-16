@@ -6,3 +6,4 @@
   * [Install the Scratch off-line editor](https://github.com/MrYsLab/s2aio/wiki/Installing-the-Scratch-Offline-Editor)
 * [Installing s2aiomulti](https://github.com/MrYsLab/s2aiomulti/wiki/Installing-s2aiomulti)
 * [Configuring the routing map](https://github.com/MrYsLab/s2aiomulti/wiki/Configuring-the-routing-map)
+* [Starting s2aiomulti](https://github.com/MrYsLab/s2aiomulti/wiki/Starting-the-s2aior-Router)
