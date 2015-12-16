@@ -3,5 +3,5 @@
 ![](https://github.com/MrYsLab/s2aiomulti/blob/master/documentation/highlevel.png)
 
 It consists of 2 major software components:
-* [The s2aior router.](https://github.com/MrYsLab/s2aiomulti/wiki/s2aior)
-* The s2aios Arduino server.
+* [The s2aior router](https://github.com/MrYsLab/s2aiomulti/wiki/s2aior)
+* [The s2aios Arduino server](https://github.com/MrYsLab/s2aiomulti/wiki/s2aios)
