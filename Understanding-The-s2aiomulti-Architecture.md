@@ -5,3 +5,9 @@
 It consists of 2 major software components:
 * The s2aior router
 * The s2aios Arduino server
+
+Both of these components are based on [s2aio](https://github.com/MrYsLab/s2aio/wiki)
+
+The diagram below shows the dataflow through the s2aiomulti software components.
+
+![]()
