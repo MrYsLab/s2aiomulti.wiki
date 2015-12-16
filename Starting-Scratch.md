@@ -27,6 +27,8 @@ directory, you should see the following files:
 
 ![](https://github.com/MrYsLab/s2aiomulti/blob/master/documentation/sprojects.png)
 
-To load the blocks for your language, select File/Open
+To load the blocks for your language, select File/Open and the file for your language.
+
+![](https://github.com/MrYsLab/s2aiomulti/blob/master/documentation/sopen.png)
 
 
