@@ -4,6 +4,6 @@ The Scratch blocks for s2aiomulti are essentially the same as the blocks for [s2
 
 The board selector is located on the extreme left hand side of all the blocks.
 
-Please note: Currently only Scratch is supported. Blocks for the Snap! will be available sometime in the future.
+Please note: Currently only Scratch is supported. Blocks for Snap! will be available sometime in the future.
 
 [Click here for block documentation](https://github.com/MrYsLab/s2aio/wiki/s2aio-Programming-Blocks).
