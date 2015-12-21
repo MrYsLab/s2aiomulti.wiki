@@ -5,7 +5,7 @@
   * [Upload FirmataPlus to all Arduino boards](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino)
   * [Install the Scratch off-line editor](https://github.com/MrYsLab/s2aio/wiki/Installing-the-Scratch-Offline-Editor)
 * [Installing s2aiomulti](https://github.com/MrYsLab/s2aiomulti/wiki/Installing-s2aiomulti)
-* [Configuring the routing map](https://github.com/MrYsLab/s2aiomulti/wiki/Configuring-the-routing-map)
+* [Configuring the routing map with s2aiobe](https://github.com/MrYsLab/s2aiomulti/wiki/Configuring-the-routing-map)
 * [Starting Scratch](https://github.com/MrYsLab/s2aiomulti/wiki/Starting-Scratch)
 * [Starting s2aiomulti](https://github.com/MrYsLab/s2aiomulti/wiki/Starting-the-s2aior-Router)
 * [s2aiomulti Programming Blocks](https://github.com/MrYsLab/s2aiomulti/wiki/s2aiomulti-Programming-Blocks)
