@@ -2,6 +2,8 @@ Before starting _s2aior_, the s2aiomulti router, you must configure a routing ma
 
 This editor uses tkinter, so please make sure that it is installed as part of your Python distribution.
 
+If you configured a map manually with a previous release of s2aiomulti, you will need to reconfigure using the editor.
+
 To start the editor, open a terminal window and type:
 
 `
