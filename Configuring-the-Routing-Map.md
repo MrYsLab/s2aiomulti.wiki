@@ -3,6 +3,7 @@ Before starting _s2aior_, the s2aiomulti router, you must configure a routing ma
 This editor uses tkinter, so please make sure that it is installed as part of your Python distribution.
 
 To start the editor, open a terminal window and type:
+
 `
 s2aiobe
 `
