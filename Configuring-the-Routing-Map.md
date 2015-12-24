@@ -49,3 +49,55 @@ If you use this command line option, you will also have to start the router usin
 `
 s2aior -p C:\mystuff
 `
+### Understanding The Contents of the _boards.cfg_ Configuration File
+
+The board configuration editor creates and maintains the boards.cfg configuration file that it places in the s2aior_boards directory. This directory is created by the editor and is located either in your HOME directory or in the directory you specified with the -p command line option. 
+
+The boards.cfg file contains an entry for each of the potential 10 Arduino boards supported by s2aiomulti.
+
+The file is a text file and a typical entry looks as follows:
+
+```
+[board1]
+board_id = 1
+active = yes
+com_port = /dev/ttyACM0
+http_server_address = 127.0.0.1
+http_server_port = 50215
+arduino_ip_address = None
+arduino_ip_port = None
+router_address = 127.0.0.1
+router_port = 50208
+```
+
+Here is a description of all of the fields of a board entry. The fields that are in _italic_ are the fields currently maintained by the s2aiobe editor. All other fields are populated when the file is created.
+
+**[board1]**
+* This is the section number for a given board.
+
+_**board_id = 1**_
+* This is the board identifier. Currently it uses the same id value as the board section number.
+
+_**active = yes**_
+* If active is set to yes, the router will create an s2aios server for the board.
+
+_**com_port = /dev/ttyACM0**_ 
+* This is the COM port used when connecting an Arduino through a USB cable to your computer. You should make sure that each board has a unique COM port entry.
+
+**http_server_address = 127.0.0.1**
+* This is the IP address of the s2aios HTTP server.
+
+**http_server_port = 50215**
+* This is the IP port of for the s2aios HTTP server. This value must be a unique value - each board must contain a different port number.
+
+_**arduino_ip_address = None**_
+* This field is used to identify the IP address of a [WiFly](https://www.sparkfun.com/products/11048) or equivalent TCP to Serial Converter. Normally this field is not used, but is included for those controlling a [RedBot](https://www.sparkfun.com/products/12649) robot over WiFi.
+
+_**arduino_ip_port = None**_
+* This field is used to identify the IP port of a [WiFly](https://www.sparkfun.com/products/11048) or equivalent TCP to Serial Converter. Normally this field is not used, but is included for those controlling a [RedBot](https://www.sparkfun.com/products/12649) robot over WiFi.
+
+**router_address = 127.0.0.1**
+* This field is the IP address of the s2aior router's HTTP server. This field should contain the same value for all boards.
+
+**router_port = 50208**
+* This field is the IP Port of the s2aior router's HTTP server. This field should contain the same value for all boards.
