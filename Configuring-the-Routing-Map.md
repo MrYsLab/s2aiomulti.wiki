@@ -6,7 +6,7 @@ If you configured a map manually with a previous release of s2aiomulti, you will
 
 To start the editor, open a terminal window and type:
 
-`
+`f
 s2aiobe
 `
 
@@ -17,7 +17,7 @@ To create an entry, select the board number from the drop down list. You should 
 Next set the board to active by select "yes" from the drop down list.
 
 Then enter the connectivity information. If you are using a USB cable, enter the COM port for the board.
-If you are using an ethernet connection, fill in the IP address and Port number.
+If you are using a wireless connection, fill in the IP address and Port number. It is assumed for wireless operation that you are using a device, such as the [WiFly](https://www.sparkfun.com/products/11048) module that converts TCP/IP to serial data. 
 
 ![](https://github.com/MrYsLab/s2aiomulti/blob/master/documentation/s2aiobe2.png)
 
