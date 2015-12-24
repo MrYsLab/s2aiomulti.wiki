@@ -72,6 +72,8 @@ router_port = 50208
 
 Here is a description of all of the fields of a board entry. The fields that are in _italic_ are the fields currently maintained by the s2aiobe editor. All other fields are populated when the file is created.
 
+You may wish to refer to the [data flow data diagram](https://github.com/MrYsLab/s2aiomulti/wiki/Understanding-The-s2aiomulti-Architecture) for a better understanding of these fields.
+
 **[board1]**
 * This is the section number for a given board.
 
